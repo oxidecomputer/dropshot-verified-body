@@ -14,7 +14,7 @@ github = [
 ]
 
 [dependencies]
-async-trait = "0.1.92"
+async-trait = "0.1.96"
 digest = { version = "0.11", features = ["mac"] }
 dropshot = "0.18.0"
 hex = { version = "0.4.3", optional = true }
